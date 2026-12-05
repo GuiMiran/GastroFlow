@@ -20,3 +20,7 @@ For an in-scope change:
 Do not invent or silently update legal rules. A trace tag is a declaration, not
 proof that behaviour is correct.
 
+
+## INV-SDD-001 · Required change workflow
+
+For every improvement or correction follow [Spec Kit and Harness Engineering](docs/sdd-change-policy.md) before editing implementation. Load affected Spectra rules and local checks only. Use /harness or /harnes where supported. Preserve stricter instructions and human approvals.
